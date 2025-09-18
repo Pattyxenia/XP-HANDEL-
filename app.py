@@ -1,0 +1,1 @@
+<hier käme der gleiche Code wie in der Canvas-Datei, unverändert>

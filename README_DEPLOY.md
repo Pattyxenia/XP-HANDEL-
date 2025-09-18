@@ -1,0 +1,1 @@
+# Deployment auf Render\n1. Repo auf GitHub hochladen\n2. Render Web Service erstellen\n3. Environment Variablen setzen (siehe .env.example)\n4. Deploy!
